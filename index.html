@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Validador de CPF</title>
+<script src="script.js" defer></script>
+
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    margin-top:100px;
+}
+
+input{
+    padding:10px;
+    font-size:16px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+#resultado{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<h2>Validador de CPF</h2>
+
+<input type="text" id="cpf" placeholder="Digite o CPF">
+<br><br>
+
+<button onclick="validarCPF()">Validar CPF</button>
+
+<div id="resultado"></div>
+
+</body>
+</html>
